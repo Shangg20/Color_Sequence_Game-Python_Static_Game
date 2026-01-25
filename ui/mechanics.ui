@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Frame</class>
+ <widget class="QFrame" name="Frame">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Frame</string>
+  </property>
+  <widget class="QLabel" name="mechanics_bg">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>750</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/bg_cover2.png);
+background-repeat: no-repeat;
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="content_bg">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>100</y>
+     <width>821</width>
+     <height>611</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <underline>true</underline>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(20, 185, 255);
+border-radius: 25px;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="htgw_label">
+   <property name="geometry">
+    <rect>
+     <x>418</x>
+     <y>120</y>
+     <width>401</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Segoe UI Black</family>
+     <pointsize>26</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+     <underline>true</underline>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">
+color: rgb(0, 0, 88);</string>
+   </property>
+   <property name="text">
+    <string>How the Game Works!</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="htgw_descriptions">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>200</y>
+     <width>731</width>
+     <height>471</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Mongolian Baiti</family>
+     <pointsize>18</pointsize>
+     <weight>50</weight>
+     <italic>false</italic>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="layoutDirection">
+    <enum>Qt::LeftToRight</enum>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(0, 0, 50);</string>
+   </property>
+   <property name="text">
+    <string>1. The player begins with a simple sequence of one or two buttons lighting up in 
+a pattern (e.g., Red → Blue).
+2. The player must click the buttons in the exact order they light up. For 
+example, if Red → Blue lights up, the player clicks &quot;Red,&quot; then &quot;Blue.&quot;
+3. Each round, the sequence gets longer by adding a new color. 
+For example:
+Round 1: Red → Blue
+Round 2: Red → Blue → Yellow
+Round 3: Red → Blue → Yellow → Green
+4. If the player gets the sequence correct, they proceed to the next round, 
+and the sequence grows longer.
+5. If they make a mistake, a sound or visual cue indicates the error, and 
+the game restarts or deducts points.
+6. Players earn points based on how many rounds they clear. 
+7. Sequences may light up faster as the rounds progress, adding to the 
+challenge.
+ </string>
+   </property>
+   <property name="scaledContents">
+    <bool>false</bool>
+   </property>
+   <property name="indent">
+    <number>15</number>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="exit_button">
+   <property name="geometry">
+    <rect>
+     <x>1060</x>
+     <y>10</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/EXIT_button_m.png);
+background-repeat: no-repeat;
+background-position: center;
+border:none;
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="../mechanics.qrc"/>
+ </resources>
+ <connections/>
+</ui>

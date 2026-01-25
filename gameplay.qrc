@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="images">
+    <file>images/bg_gameplay.jpg</file>
+    <file>images/yellow_button.png</file>
+    <file>images/home_button.png</file>
+    <file>images/red_button.png</file>
+    <file>images/pause_button.png</file>
+    <file>images/green_button.png</file>
+    <file>images/blue_button.png</file>
+  </qresource>
+</RCC>

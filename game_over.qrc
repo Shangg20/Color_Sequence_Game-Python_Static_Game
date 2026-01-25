@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="images">
+    <file>images/broken_bg.png</file>
+    <file>images/retry_button.png</file>
+    <file>images/close_button.png</file>
+  </qresource>
+</RCC>

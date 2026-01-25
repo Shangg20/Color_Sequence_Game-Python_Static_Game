@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="img">
+    <file>images/SETTINGS_button.png</file>
+    <file>images/mechanics_button.png</file>
+    <file>images/EXIT_button.png</file>
+    <file>images/button_rbg.png</file>
+    <file>images/bg_cover2.png</file>
+  </qresource>
+</RCC>

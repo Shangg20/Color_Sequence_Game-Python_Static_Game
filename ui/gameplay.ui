@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GamePlay</class>
+ <widget class="QFrame" name="GamePlay">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Frame</string>
+  </property>
+  <widget class="QPushButton" name="HOME_button">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>20</y>
+     <width>111</width>
+     <height>111</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/home_button.png);
+background-repeat: no-repeat;
+background-position: center;
+
+border: none;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="PAUSE_button">
+   <property name="geometry">
+    <rect>
+     <x>1050</x>
+     <y>20</y>
+     <width>111</width>
+     <height>111</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/pause_button.png);
+background-repeat: no-repeat;
+background-position: center;
+border: none;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="currscore_label">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>50</y>
+     <width>381</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Rockwell Extra Bold</family>
+     <pointsize>24</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(0, 0, 127);</string>
+   </property>
+   <property name="text">
+    <string>Current Score:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="highscore_label">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>50</y>
+     <width>321</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Rockwell Extra Bold</family>
+     <pointsize>24</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(0,0,127);</string>
+   </property>
+   <property name="text">
+    <string>High Score:</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="red_button">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>170</y>
+     <width>361</width>
+     <height>251</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #4CAF50; 
+    color: white;
+    border: none; 
+    padding: 10px;  
+    border-radius: 30px;
+}
+QPushButton {
+	background-image: url(:/images/images/red_button.png);
+    background-repeat: no-repeat;  
+    background-position: center; 
+    border: 4px solid black; 
+}
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="yellow_button">
+   <property name="geometry">
+    <rect>
+     <x>610</x>
+     <y>170</y>
+     <width>361</width>
+     <height>251</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #4CAF50; 
+    color: white;
+    border: none; 
+    padding: 10px;  
+    border-radius: 30px;
+}
+QPushButton {
+	background-image: url(:/images/images/yellow_button.png);
+    background-repeat: no-repeat;  
+    background-position: center; 
+    border: 4px solid black; 
+}
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="blue_button">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>430</y>
+     <width>361</width>
+     <height>251</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #4CAF50; 
+    color: white;
+    border: none; 
+    padding: 10px;  
+    border-radius: 30px;
+}
+QPushButton {
+	background-image: url(:/images/images/blue_button.png);
+    background-repeat: no-repeat;  
+    background-position: center; 
+    border: 4px solid black; 
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="green_button">
+   <property name="geometry">
+    <rect>
+     <x>610</x>
+     <y>430</y>
+     <width>361</width>
+     <height>251</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #4CAF50; 
+    color: white;
+    border: none; 
+    padding: 10px;  
+    border-radius: 30px;
+}
+QPushButton {
+	background-image: url(:/images/images/green_button.png);
+    background-repeat: no-repeat;  
+    background-position: center; 
+    border: 4px solid black; 
+}
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="gameplay_bg">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1200</width>
+     <height>750</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/bg_gameplay.jpg);
+background-repeat: no-repeat;
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="pixmap">
+    <pixmap resource="../gameplay.qrc">:/images/images/bg_gameplay.jpg</pixmap>
+   </property>
+  </widget>
+  <zorder>gameplay_bg</zorder>
+  <zorder>HOME_button</zorder>
+  <zorder>PAUSE_button</zorder>
+  <zorder>currscore_label</zorder>
+  <zorder>highscore_label</zorder>
+  <zorder>red_button</zorder>
+  <zorder>yellow_button</zorder>
+  <zorder>blue_button</zorder>
+  <zorder>green_button</zorder>
+ </widget>
+ <resources>
+  <include location="../gameplay.qrc"/>
+ </resources>
+ <connections/>
+</ui>

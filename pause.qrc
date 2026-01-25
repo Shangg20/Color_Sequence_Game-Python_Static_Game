@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="image">
+    <file>images/resume_button_PAUSE.png</file>
+    <file>images/EXIT_button_PAUSE.png</file>
+    <file>images/pause_button_label.png</file>
+    <file>images/restart_button_PAUSE.png</file>
+  </qresource>
+</RCC>
