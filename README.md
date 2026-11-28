@@ -28,11 +28,11 @@ Color Sequence Game is a lightweight desktop application focused on visual patte
 3. **Activate the virtual environment:**
 
    Windows (Command Prompt):
-
+   ```bash
    venv\Scripts\activate
 
    Windows (PowerShell):
-
+   ```bash
    .\venv\Scripts\Activate.ps1
 
    macOS / Linux:
