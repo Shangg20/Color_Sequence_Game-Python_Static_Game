@@ -47,7 +47,7 @@ Color Sequence Game is a lightweight desktop application focused on visual patte
 6. **Run the application:**
 
    ```bash
-   python game_loading.py
+   python ColorSequenceGame.py
    
    
    
