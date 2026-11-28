@@ -15,6 +15,36 @@ Color Sequence Game is a lightweight desktop application focused on visual patte
 ## Setup Instructions
 
 1. **Clone the repository:**
+
    ```bash
-   git clone https://github.com/Shangg20/Color_Sequence_Game-Python_Static_Game.git
+   git clone [https://github.com/Shangg20/Color_Sequence_Game-Python_Static_Game.git](https://github.com/Shangg20/Color_Sequence_Game-Python_Static_Game.git)
    cd Color_Sequence_Game-Python_Static_Game
+
+2. **Create a Virtual Environment**
+
+   ```bash
+   python -m venv venv
+
+3. **Activate the virtual environment:**
+   Windows (Command Prompt):
+   venv\Scripts\activate
+
+   Windows (PowerShell):
+   .\venv\Scripts\Activate.ps1
+
+   macOS / Linux:
+   ```bash
+   source venv/bin/activate
+
+4. **Install dependencies:**
+
+   ```bash
+   pip install PyQt5
+
+5. **Run the application:**
+
+   ```bash
+   python game_loading.py
+   
+   
+   
