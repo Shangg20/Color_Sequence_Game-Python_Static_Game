@@ -26,22 +26,25 @@ Color Sequence Game is a lightweight desktop application focused on visual patte
    python -m venv venv
 
 3. **Activate the virtual environment:**
+
    Windows (Command Prompt):
+
    venv\Scripts\activate
 
    Windows (PowerShell):
+
    .\venv\Scripts\Activate.ps1
 
    macOS / Linux:
    ```bash
    source venv/bin/activate
 
-4. **Install dependencies:**
+5. **Install dependencies:**
 
    ```bash
    pip install PyQt5
 
-5. **Run the application:**
+6. **Run the application:**
 
    ```bash
    python game_loading.py
